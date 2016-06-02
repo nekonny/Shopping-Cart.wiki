@@ -12,15 +12,13 @@ After selecting items for purchase, the only accepted payment methods are Paypal
 
 Each individual item should have an accompanying image as well as a short description. Optional properties include weight, dimensions and media type.
 
-All merchandise should be searchable by name and by tag.
+All merchandise should be searchable by name and tag yet categorized for "item type". 
 
-Shipping costs must be calculated based on the quantity, weight and type of products selected.
+Item type will help me determine shipping costs and packaging materials needed for a shipment. Shipping costs must be calculated based on the quantity, weight and type of products selected.
 
-The two initial categories of product on offer will be Books and Posters. This can be expanded upon by additional categories can be added at a later
+The first two categories we will launch with are books and posters.
 
-Books are split into 2 subcategories; Artbooks and Graphic Novels
 
-Posters are split into various categories based on their content. One poster may belong to various categories such as Gaming, Chibi, or even a particular title.
 
 
 
