@@ -6,6 +6,9 @@ The goal of the shopping cart is to sell my artwork. I usually sell at cons. And
 - The front page must have a large volume of things to select from.
 - Thumbnails of all words must be large and attractive. 
 
+On my table I display various items, such as books, posters, buttons, stickers and buttons. I try to organize these into groups to make browsing easier for the customers. I also group artwork that has a similar theme (such as characters from the same movie or game) together to help the customer locate something that he or she may be more interested in.
+
+
 Products on offer are split into major and minor categories.
 
 Visitors can select various items, add them to a virtual cart, and complete the purchase online via paypal.
