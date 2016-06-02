@@ -1,6 +1,10 @@
 #Welcome to "The Artbooth" wiki!
 
-"The ArtBooth" is a virtual representation of an Artist's Alley table, and offers original art merchandise for purchase.
+The goal of the shopping cart is to sell my artwork. I usually sell at cons. And in order to advertise all of my work at once, I lay out my work in a grid so that people can see as much of of my art as they can at once. I feel that if a customer has to "dig" for my art, I will lose exposure and customers. So I would like to have my shopping cart achieve the following goals.
+
+- Function as a traditional shopping cart in most respects.
+- The front page must have a large volume of things to select from.
+- Thumbnails of all words must be large and attractive. 
 
 Products on offer are split into major and minor categories.
 
