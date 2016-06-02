@@ -4,16 +4,15 @@ The goal of the shopping cart is to sell my artwork. I usually sell at cons. And
 
 - Function as a traditional shopping cart in most respects.
 - The front page must have a large volume of things to select from.
-- Thumbnails of all words must be large and attractive. 
+- Thumbnails of all works must be large and attractive. 
 
-On my table I display various items, such as books, posters, buttons, stickers and buttons. I try to organize these into groups to make browsing easier for the customers. I also group artwork that has a similar theme (such as characters from the same movie or game) together to help the customer locate something that he or she may be more interested in.
+On my table, I display various items such as books, posters, buttons, stickers and bookmarks. I try to organize these into groups to make browsing easier for the customers. I also group artwork that has a similar theme (such as characters from the same movie or game) together to help the customer locate something that he or she may be more interested in.
 
+After selecting items for purchase, the only accepted payment methods are Paypal + Credit Card. 
 
-Products on offer are split into major and minor categories.
+Each individual item should have an accompanying image as well as a short description. 
 
-Visitors can select various items, add them to a virtual cart, and complete the purchase online via paypal.
-
-Each individual item should have an accompanying image as well as a short description.
+All merchandise should be searchable by name and by category.
 
 Shipping costs must be calculated based on the quantity, weight and type of products selected.
 
