@@ -10,9 +10,9 @@ On my table, I display various items such as books, posters, buttons, stickers a
 
 After selecting items for purchase, the only accepted payment methods are Paypal + Credit Card. 
 
-Each individual item should have an accompanying image as well as a short description. 
+Each individual item should have an accompanying image as well as a short description. Optional properties include weight, dimensions and media type.
 
-All merchandise should be searchable by name and by category.
+All merchandise should be searchable by name and by tag.
 
 Shipping costs must be calculated based on the quantity, weight and type of products selected.
 
