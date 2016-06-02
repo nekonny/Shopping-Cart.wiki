@@ -1,6 +1,6 @@
-#Welcome to the Artbooth wiki!
+#Welcome to "The Artbooth" wiki!
 
-The ArtBooth is a virtual representation of an Artist's Alley Table, and offers original art merchandise for purchase.
+"The ArtBooth" is a virtual representation of an Artist's Alley table, and offers original art merchandise for purchase.
 
 Products on offer are split into major and minor categories.
 
