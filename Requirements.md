@@ -12,7 +12,9 @@ After selecting items for purchase, the only accepted payment methods are Paypal
 
 Each individual item should have an accompanying image as well as a short description. Optional properties include weight, dimensions and media type.
 
-All merchandise should be searchable by name and tag yet categorized for "item type". 
+All merchandise should be searchable by name and tag yet categorized for "item type".
+
+When someone does a search by name or tag, the results should show all items that included any of the search terms.
 
 Item type will help me determine shipping costs and packaging materials needed for a shipment. Shipping costs must be calculated based on the quantity, weight and type of products selected.
 
